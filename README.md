@@ -11,31 +11,68 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. Open Autodesk Fusion 360 and select the New Design option to create a new design workspace. 
+2. Go to Document Settings and change the units to Millimeters (mm) for accurate modelling. 
+3. Select the XY plane from the origin planes and click on Create Sketch to begin drawing the tabletop profile.
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
 
-### STEP-2:
-Select sketch option and choose create sketch
+![image](
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+4. Select the Rectangle tool from the Sketch toolbar and draw a square profile on the XY plane. 
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+![image](
+
+
+5. Use the Sketch Dimension command (D) to specify the length and width of the rectangle as 30 mm × 30 mm. 
+
+
+![image](
+
+
+6. Check the dimensions and ensure that the rectangular sketch is properly constrained. Click Finish Sketch to complete the profile. 
+
+
+![image](
+
+ 
+7. Select the rectangular profile and choose Create → Extrude from the Solid toolbar. 
+8. Enter an extrusion distance of 4 mm to create the tabletop
+thickness. Select New Body as the operation and click OK.
+
+![image](
+
+
+10. Rotate the model to view the bottom face of the tabletop. Select the bottom face and click Create Sketch. 
+11. Select the Rectangle tool and draw four small rectangular profiles at the four corners of the tabletop. These profiles represent the table legs. 
+12. Apply Sketch Dimension (D) to each rectangular profile and specify the leg cross-section as 2 mm × 2 mm. Position the rectangles at the four corners according to the given drawing. 
+
+
+![image](
+
+
+13. Click Finish Sketch to complete the four leg 
+profiles.
+
+![image](
+
+
+15. Select all four rectangular profiles and choose Create →
+Extrude. 
+16. Enter an extrusion distance of 30 mm in the downward direction to form the four table legs. 
+17. Select Join as the operation to connect all four legs with the tabletop and click OK. 
+18. Rotate the model and inspect the completed 3D table. Verify the tabletop dimensions, thickness and leg positions. 
+19. To generate the engineering drawing, select File → New Drawing → From Design. 
+
 
 ## OUTPUT
+
+![image](
+
+
+![image](
+
 
 
 ## RESULT:
